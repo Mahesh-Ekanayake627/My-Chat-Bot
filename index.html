@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,19 +17,22 @@
             </div>
             <div class="col-10"
                 style="color: black; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
-                <h2>Chat With ChatBot</h2>
+                <h2>Chat With<span style="color: rgb(159, 189, 238);"> ChatBot</span></h2>
                 <h4>Your smart assistant</h4>
             </div>
+            
         </div>
         <hr>
         <div class="chatBody mt-5" id="loardMessage">
-            
+            <div class="emptyMessage">
+                <h4>ask anything in <span style="color: rgb(159, 189, 238);"> ChatBot!</span> </h4>
+            </div>
         </div>
         <div class="chatInput">
-            <form class="d-flex gap-2" role="search" onsubmit="Sendmessage()">
+            <form class="d-flex gap-2" role="search" onsubmit="Sendmessage(event)">
                 <input class="form-control " type="text" placeholder="Ask ChatBot..." id="textUserInput"
                     aria-label="Search" style="background-color: rgb(231, 231, 239);">
-                <button class="btn-outline theme-primary" type="button" onclick="Sendmessage()">ASK</button>
+                <button class="btn-outline theme-primary" type="button" onclick="Sendmessage()">Ask</button>
             </form>
         </div>
     </div>
