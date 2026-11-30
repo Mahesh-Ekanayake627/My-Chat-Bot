@@ -23,10 +23,12 @@ body{
     padding: 20px;
     border-top: 1px solid #dee2e6;
     background-color: #f8f9fa;
+    border-radius: 35px;
 }
 .chatBody {
     flex: 1;
     overflow-y: auto;
+    color: black;
 }
 .chatInput form {
     display: flex;
@@ -35,12 +37,13 @@ body{
 
 .chatInput input {
     flex: 1;
-    height: 25px;
+    height: 45px;
     border-radius: 15px;
+    color: black;
 }
 
 .chatInput button {
-    height: 25px;
+    height: 45px;
     padding: 0 25px;
     border-radius: 15px;
 }
