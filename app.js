@@ -28,26 +28,28 @@ function Sendmessage() {
       botmessage = marked.parse(result.output[1].content[0].text);
       // document.getElementById("botMessage").innerHTML=botmessage;
 
+      let textUserInput = document.getElementById("textUserInput").value
       const messageOb = {
         textUserInput: textUserInput,
         botMessage: botmessage
       };
       messagearray.push(messageOb);
+
+      // document.getElementById("userMessage").innerHTML = textUserInput;
+
+      document.getElementById("loardMessage").innerHTML = "";
+
+      for (let i = 0; i < messagearray.length; i++) {
+        document.getElementById("loardMessage").innerHTML += `
+        <div class="alert theme-secondary col-6 ms-auto me-3 d-grid" style="color: white;" role="alert">
+        <p>${messagearray.textUserInput}</p>
+        </div>
+        <div class="alert theme-secondary col-8 ms-3 mt-5  d-grid" style="color: white;" role="alert">
+        <p>${messagearray.botMessage}</p>
+        </div>`
+      }
+
+      console.log(messagearray.botMessage);
+
     })
-
-  let textUserInput = document.getElementById("textUserInput").value
-  // document.getElementById("userMessage").innerHTML = textUserInput;
-
-  document.getElementById("loardMessage").innerHTML="";
-
-  for (let i = 0; i < messagearray.length; i++) {
-    document.getElementById("loardMessage").innerHTML += `
-      <div class="alert theme-secondary col-6 ms-auto me-3 d-grid" style="color: white;" role="alert">
-                <p>${messagearray.textUserInput}</p>
-            </div>
-            <div class="alert theme-secondary col-8 ms-3 mt-5  d-grid" style="color: white;" role="alert">
-                <p>${messagearray.botMessage}</p>
-            </div>`
-            
-  }
 }
