@@ -1,4 +1,47 @@
-body {
-    background-color: #404243 !important;
+body{ 
+    background-color: rgb(237, 238, 243);
+    min-height: 100vh;
+    justify-content: center;
+    align-items: flex-start;
+    display: flex;
+    margin: 0; 
+    box-sizing: border-box;
+
+}
+.mainBox{
+    background-color: rgb(249, 249, 249);
+    width: 90%;
+    height:calc(100vh - 50px);
+    border-radius: 35px;
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 1.2);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    
+}
+.chatInput {
+    padding: 20px;
+    border-top: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+.chatBody {
+    flex: 1;
+    overflow-y: auto;
+}
+.chatInput form {
+    display: flex;
+    gap: 10px;
+}
+
+.chatInput input {
+    flex: 1;
+    height: 25px;
+    border-radius: 15px;
+}
+
+.chatInput button {
+    height: 25px;
+    padding: 0 25px;
+    border-radius: 15px;
 }
 
