@@ -1,0 +1,26 @@
+{
+  "name": "my-chat-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mahesh-Ekanayake627/My-Chat-Bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mahesh-Ekanayake627/My-Chat-Bot/issues"
+  },
+  "homepage": "https://github.com/Mahesh-Ekanayake627/My-Chat-Bot#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
