@@ -1,4 +1,7 @@
 const messagearray = [];
+
+function Sendmessage(event) {
+  
   event.preventDefault();
   // console.log(messagearray);
   const myHeaders = new Headers();
@@ -8,7 +11,7 @@ const messagearray = [];
     method: "POST",
     headers: myHeaders,
     body: JSON.stringify({
-        message: document.getElementById("textUserInput").value,
+        message: document.getElementById("textUserInput").value
     })
   };
   
@@ -32,7 +35,6 @@ const messagearray = [];
 
       // document.getElementById("userMessage").innerHTML = textUserInput;
 
-      displayMessages();
       document.getElementById("loardMessage").innerHTML = "";
       
       for (let i = 0; i < messagearray.length; i++) {
