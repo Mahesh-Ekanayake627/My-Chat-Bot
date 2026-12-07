@@ -30,7 +30,7 @@
             </div>
         </div>
         <div class="chatInput">
-            <form class="d-flex gap-2" role="search" >
+            <form class="d-flex gap-2" role="search" onsubmit="Sendmessage(event)">
                 <input class="form-control " type="text" placeholder="Ask ChatBot..." id="textUserInput"
                     aria-label="Search" style="background-color: rgb(231, 231, 239);">
                 <button class="btn-outline theme-primary" type="button" onclick="Sendmessage(event)">Ask</button>

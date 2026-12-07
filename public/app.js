@@ -1,5 +1,6 @@
 const messagearray = [];
 
+const sessionId = crypto.randomUUID();
 function Sendmessage(event) {
   
   event.preventDefault();
@@ -11,7 +12,8 @@ function Sendmessage(event) {
     method: "POST",
     headers: myHeaders,
     body: JSON.stringify({
-        message: document.getElementById("textUserInput").value
+        message: document.getElementById("textUserInput").value,
+        sessionId: sessionId
     })
   };
   
@@ -35,6 +37,7 @@ function Sendmessage(event) {
 
       // document.getElementById("userMessage").innerHTML = textUserInput;
 
+      displayMessages();
       document.getElementById("loardMessage").innerHTML = "";
       
       for (let i = 0; i < messagearray.length; i++) {
@@ -49,6 +52,5 @@ function Sendmessage(event) {
         </div>
         </div>` 
       }
-      
     })
   }
