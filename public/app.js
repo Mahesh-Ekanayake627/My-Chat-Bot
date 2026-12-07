@@ -39,7 +39,7 @@ function Sendmessage(event) {
 
       for (let i = 0; i < messagearray.length; i++) {
         document.getElementById("loardMessage").innerHTML += `
-        <div class="user-message">
+        <div class="user-message ms-auto">
           <p>${messagearray[i].textUserInput}</p>
         </div>
 
