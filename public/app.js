@@ -44,7 +44,7 @@ function Sendmessage(event) {
         </div>
         
         <div class="d-flex">
-        <img src="robot.png" height="40px"><div class="alert theme-secondary col-8 ms-3 mt-5 mb-5 d-grid" style="color: white; max-width : fit-content;" role="alert">
+        <img src="robot.png" height="40px"><div class="col-10 ms-3 mt-5 mb-5 d-grid" style="color: white; max-width : fit-content;" role="alert">
         <p>${messagearray[i].botMessage}</p>
         </div>
         </div>` 
