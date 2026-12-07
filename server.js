@@ -59,7 +59,10 @@ app.post("/api/chat", async (req, res) => {
     }
 });
 const PORT = process.env.PORT || 3000;
+<<<<<<< HEAD
 
+=======
+>>>>>>> 4a5fa707fce3ab6d20b656b0d609a0177cdd648e
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
