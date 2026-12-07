@@ -1,8 +1,4 @@
 const messagearray = [];
-
-const sessionId = crypto.randomUUID();
-function Sendmessage(event) {
-  
   event.preventDefault();
   // console.log(messagearray);
   const myHeaders = new Headers();
@@ -13,7 +9,6 @@ function Sendmessage(event) {
     headers: myHeaders,
     body: JSON.stringify({
         message: document.getElementById("textUserInput").value,
-        sessionId: sessionId
     })
   };
   
